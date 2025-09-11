@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click2SOP Pro - Settings</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Click2SOP Pro Settings</h1>
+            <p>Configure your integrations and preferences</p>
+        </header>
+
+        <main>
+            <section class="settings-section">
+                <h2>🔗 Cloud Integrations</h2>
+                
+                <div class="integration-card">
+                    <div class="integration-header">
+                        <h3>📁 Google Drive</h3>
+                        <span class="status" id="driveStatus">Not connected</span>
+                    </div>
+                    <p>Automatically save your SOPs to Google Drive for easy sharing and backup.</p>
+                    <button id="configureDrive" class="btn btn-primary">Configure</button>
+                </div>
+
+                <div class="integration-card">
+                    <div class="integration-header">
+                        <h3>📝 Notion</h3>
+                        <span class="status" id="notionStatus">Not connected</span>
+                    </div>
+                    <p>Create structured pages in your Notion workspace.</p>
+                    <button id="configureNotion" class="btn btn-primary">Configure</button>
+                </div>
+            </section>
+
+            <section class="settings-section">
+                <h2>⚙️ General Settings</h2>
+                
+                <div class="setting-item">
+                    <label for="autoBlur">
+                        <input type="checkbox" id="autoBlur" checked>
+                        Auto-blur sensitive fields (passwords, credit cards)
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <label for="screenshotQuality">Screenshot Quality:</label>
+                    <select id="screenshotQuality">
+                        <option value="0.5">Low (faster)</option>
+                        <option value="0.7" selected>Medium</option>
+                        <option value="0.9">High (slower)</option>
+                    </select>
+                </div>
+
+                <div class="setting-item">
+                    <label for="defaultTemplate">Default Template:</label>
+                    <select id="defaultTemplate">
+                        <option value="professional" selected>Professional</option>
+                        <option value="modern">Modern</option>
+                        <option value="minimal">Minimal</option>
+                        <option value="corporate">Corporate</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="settings-section">
+                <h2>📊 Usage Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h4>Total SOPs Created</h4>
+                        <span class="stat-number" id="totalSOPs">-</span>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Total Steps Captured</h4>
+                        <span class="stat-number" id="totalSteps">-</span>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Files Exported</h4>
+                        <span class="stat-number" id="totalExports">-</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Click2SOP Pro v1.0.0 - Made with ❤️</p>
+            <button id="resetSettings" class="btn btn-secondary">Reset All Settings</button>
+        </footer>
+    </div>
+
+    <script src="../utils/oauth.js"></script>
+    <script src="options.js"></script>
+</body>
+</html>

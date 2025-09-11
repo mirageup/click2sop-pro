@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Click2SOP Pro"
+  },
+  "extDescription": {
+    "message": "Crie manuais passo a passo automaticamente capturando suas ações no navegador"
+  },
+  "startRecording": {
+    "message": "Iniciar Gravação"
+  },
+  "stopRecording": {
+    "message": "Parar Gravação"
+  },
+  "exportSOP": {
+    "message": "Exportar SOP"
+  },
+  "clearSteps": {
+    "message": "Limpar Passos"
+  },
+  "noStepsRecorded": {
+    "message": "Nenhum passo gravado ainda"
+  },
+  "stepCounter": {
+    "message": "Passo $1"
+  }
+}

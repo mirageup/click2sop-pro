@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Click2SOP Pro"
+  },
+  "extDescription": {
+    "message": "Create step-by-step manuals automatically by capturing your browser actions"
+  },
+  "startRecording": {
+    "message": "Start Recording"
+  },
+  "stopRecording": {
+    "message": "Stop Recording"
+  },
+  "exportSOP": {
+    "message": "Export SOP"
+  },
+  "clearSteps": {
+    "message": "Clear Steps"
+  },
+  "noStepsRecorded": {
+    "message": "No steps recorded yet"
+  },
+  "stepCounter": {
+    "message": "Step $1"
+  }
+}

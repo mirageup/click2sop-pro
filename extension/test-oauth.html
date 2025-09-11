@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teste OAuth Click2SOP</title>
+</head>
+<body>
+    <h1>Teste OAuth Google Drive</h1>
+    <button id="testGoogle">Conectar Google Drive</button>
+    <div id="result"></div>
+
+    <script src="utils/oauth.js"></script>
+    <script>
+        const auth = new Click2SOPAuth();
+        
+        document.getElementById('testGoogle').addEventListener('click', async () => {
+            try {
+                await auth.initialize();
+                const success = await auth.connectGoogleDrive();
+                document.getElementById('result').innerHTML = 
+                    success ? 'Google Drive conectado!' : 'Falha na conexão';
+            } catch (error) {
+                document.getElementById('result').innerHTML = 'Erro: ' + error.message;
+            }
+        });
+    </script>
+</body>
+</html>

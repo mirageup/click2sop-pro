@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Click2SOP Pro</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <img src="../assets/icons/icon32.png" alt="Click2SOP" class="logo">
+      <h1>Click2SOP Pro</h1>
+      <div class="version">v1.0.0</div>
+    </div>
+
+    <!-- Status Area -->
+    <div class="status-area">
+      <div class="recording-status" id="recordingStatus">
+        <div class="status-indicator" id="statusIndicator"></div>
+        <span id="statusText">Ready to record</span>
+      </div>
+      <div class="step-counter" id="stepCounter">0 steps recorded</div>
+    </div>
+
+    <!-- Control Buttons -->
+    <div class="controls">
+      <button id="startBtn" class="btn btn-primary">
+        <span class="btn-icon">🔴</span>
+        Start Recording
+      </button>
+      <button id="stopBtn" class="btn btn-secondary" disabled>
+        <span class="btn-icon">⏹️</span>
+        Stop Recording
+      </button>
+      <button id="clearBtn" class="btn btn-danger" disabled>
+        <span class="btn-icon">🗑️</span>
+        Clear All
+      </button>
+    </div>
+
+    <!-- Steps Preview -->
+    <div class="steps-preview">
+      <h3>Recorded Steps:</h3>
+      <div class="steps-container" id="stepsContainer">
+        <div class="no-steps" id="noSteps">
+          No steps recorded yet. Click "Start Recording" and begin navigating on any website.
+        </div>
+      </div>
+    </div>
+
+    <!-- Template Selection -->
+    <div class="template-section" id="templateSection" style="display: none;">
+      <h3>Choose Template:</h3>
+      <div class="template-grid">
+        <div class="template-option" data-template="professional">
+          <div class="template-preview professional"></div>
+          <span>Professional</span>
+        </div>
+        <div class="template-option" data-template="modern">
+          <div class="template-preview modern"></div>
+          <span>Modern</span>
+        </div>
+        <div class="template-option" data-template="minimal">
+          <div class="template-preview minimal"></div>
+          <span>Minimal</span>
+        </div>
+        <div class="template-option" data-template="corporate">
+          <div class="template-preview corporate"></div>
+          <span>Corporate</span>
+        </div>
+      </div>
+    </div>
+
+ <!-- Export Options -->
+<div class="export-section" id="exportSection" style="display: none;">
+  <h3>Export Options:</h3>
+  
+  <!-- Local Export -->
+  <div class="export-category">
+    <h4>💾 Save Locally:</h4>
+    <div class="export-buttons">
+      <button id="exportHtml" class="btn btn-export">
+        <span class="btn-icon">🌐</span>
+        HTML
+      </button>
+      <button id="exportPdf" class="btn btn-export">
+        <span class="btn-icon">📄</span>
+        PDF
+      </button>
+      <button id="exportMd" class="btn btn-export">
+        <span class="btn-icon">📝</span>
+        Markdown
+      </button>
+    </div>
+  </div>
+
+  <!-- Cloud Export -->
+  <div class="export-category">
+    <h4>☁️ Save to Cloud:</h4>
+    <div class="cloud-status" id="cloudStatus">
+      <div class="service-status">
+        <span class="service-icon">📁</span>
+        <span id="driveStatus">Google Drive: Not connected</span>
+        <button id="connectDrive" class="btn-mini">Connect</button>
+      </div>
+      <div class="service-status">
+        <span class="service-icon">📝</span>
+        <span id="notionStatus">Notion: Not connected</span>
+        <button id="connectNotion" class="btn-mini">Connect</button>
+      </div>
+    </div>
+    
+    <div class="export-buttons cloud-exports" id="cloudExports" style="display: none;">
+      <button id="exportDriveHtml" class="btn btn-export-cloud">
+        <span class="btn-icon">📁</span>
+        Drive HTML
+      </button>
+      <button id="exportDrivePdf" class="btn btn-export-cloud">
+        <span class="btn-icon">📁</span>
+        Drive PDF
+      </button>
+      <button id="exportNotionPage" class="btn btn-export-cloud">
+        <span class="btn-icon">📝</span>
+        Notion Page
+      </button>
+    </div>
+  </div>
+
+  <div class="template-info">
+    <span id="selectedTemplate">Template: Professional</span>
+    <button id="changeTemplate" class="btn-link">Change</button>
+  </div>
+</div>
+
+    <!-- Settings -->
+    <div class="settings-section">
+      <button id="settingsBtn" class="btn btn-text">
+        <span class="btn-icon">⚙️</span>
+        Settings
+      </button>
+    </div>
+  </div>
+
+  <script src="../lib/jspdf.min.js"></script>
+  <script src="../utils/oauth.js"></script>
+  <script src="../utils/export.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
